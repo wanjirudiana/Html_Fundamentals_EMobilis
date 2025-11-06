@@ -1,0 +1,38 @@
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.form-box{
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    border: rgb(128, 209, 241) 2px solid;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-width: 80%;
+}
+form{
+    width: 80%;
+    align-content: center;
+}
+input, button{
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    
+}
+button{
+    background-color: forestgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: darkgreen;
+}
